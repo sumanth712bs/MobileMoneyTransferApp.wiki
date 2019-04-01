@@ -13,7 +13,7 @@ Body :
 
 **To Get all Accounts** ->  http://localhost:8080/MobileMoneyTransferApp/webapi/account
 
-**To Get Account By Id ** ->  http://localhost:8080/MobileMoneyTransferApp/webapi/account/101
+**To Get Account By Id** ->  http://localhost:8080/MobileMoneyTransferApp/webapi/account/101
 
 
 To transfer between accounts please create minimum 2 or more accounts
