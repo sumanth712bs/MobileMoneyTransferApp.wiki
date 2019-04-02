@@ -14,7 +14,7 @@ To Add New Account -> POST -> http://localhost:8080/MobileMoneyTransferApp/webap
 
 Headers -> Content-Type : application/json and Body =
 
-{ "accountId": 102, "balance": 500}
+`{ "accountId": 102, "balance": 500}`
 
 To Get All Accounts -> GET -> http://localhost:8080/MobileMoneyTransferApp/webapi/account
 
@@ -32,7 +32,7 @@ Create 2 or more Accounts to Transfer money between accounts
 
 To Create new Transaction -> POST -> http://localhost:8080/MobileMoneyTransferApp/webapi/transaction Headers -> Content-Type : application/json and Body =
 
-{ "fromAccountId": 103, "toAccountId": 104, "transactionId": 1001, "transferAmount": 100 }
+`{ "fromAccountId": 103, "toAccountId": 104, "transactionId": 1001, "transferAmount": 100 }`
 
 To Get All Transactions -> GET -> http://localhost:8080/MobileMoneyTransferApp/webapi/transaction
 
