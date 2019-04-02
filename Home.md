@@ -2,13 +2,13 @@ Welcome to the MobileMoneyTransferApp wiki!
 
 This application is basically to create Accounts and to transfer money between accounts.
 
-Steps to Run Application
+**Steps to Run Application**
 
 mvn clean install
 
-mvn tomcat7:run
+**mvn tomcat7:run**
 
-Once Application started, Use below Endpoints
+**Once Application started, Use below Endpoints**
 
 To Add New Account -> POST -> http://localhost:8080/MobileMoneyTransferApp/webapi/account
 
@@ -28,7 +28,7 @@ To withdraw money -> http://localhost:8080/MobileMoneyTransferApp/webapi/transac
 
 eg: http://localhost:8080/MobileMoneyTransferApp/webapi/transaction/withdraw?accountId=101&amount=600
 
-Create 2 or more Accounts to Transfer money between accounts
+**Create 2 or more Accounts to Transfer money between accounts**
 
 To Create new Transaction -> POST -> http://localhost:8080/MobileMoneyTransferApp/webapi/transaction Headers -> Content-Type : application/json and Body =
 
